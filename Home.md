@@ -18,7 +18,7 @@ bool awsl = false；`
 ## 201-300
 ## 301-400
 ## 401-500
-[[470. Implement Rand10() Using Rand7()|470. Implement Rand10() Using Rand7()]]
+[[470. Implement Rand10() Using Rand7()|470. Implement Rand10() Using Rand7()]]  
 [[478. Generate Random Point in a Circle|478. Generate Random Point in a Circle]]
 ## 501-600
 ## 601-700
