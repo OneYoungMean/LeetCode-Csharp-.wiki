@@ -9,10 +9,8 @@ bool awsl = false；`
 
 ## 记录格式
 
-> ## 题目：
-> ## 答案：
-> ```c#
-> ```
+>[格式](https://github.com/OneYoungMean/LeetCode/wiki/格式)
+
 
 # 题库记录区
 ## 1-100
