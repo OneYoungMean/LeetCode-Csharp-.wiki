@@ -7,6 +7,13 @@ bool awsl = false；`
 >**我OYM就是饿死，就是从这跳下去，我也不会断一天更！**  
 >[诶，真香~ ](https://github.com/OneYoungMean/LeetCode/wiki/真香区)
 
+## 记录格式
+
+> ## 题目：
+> ## 答案：
+> ```c#
+> ```
+
 # 题库记录区
 ## 1-100
 ## 101-200
