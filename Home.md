@@ -5,8 +5,8 @@
 OYM是一个有趣的人，主要体现在不守诺言和多变性格上面，如果他彻底断更了，请将这个bool值改成true：  
 bool awsl = false；`  
 >**我OYM就是饿死，就是从这跳下去，我也不会断一天更！**  
->诶，真香~  
-真香区传送门：[把那晚饭给我！](https://github.com/OneYoungMean/LeetCode/wiki/真香区)
+>[诶，真香~ ](https://github.com/OneYoungMean/LeetCode/wiki/真香区)
+
 # 题库记录区
 ## 1-100
 ## 101-200
