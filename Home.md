@@ -16,6 +16,8 @@ bool awsl = false；`
 ## 1-100
 ## 101-200
 ## 201-300
+[[289. Game of Life|289. Game of Life]]   
+
 ## 301-400
 ## 401-500
 [[470. Implement Rand10() Using Rand7()|470. Implement Rand10() Using Rand7()]]   
