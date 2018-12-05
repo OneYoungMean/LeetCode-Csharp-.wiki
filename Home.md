@@ -21,6 +21,7 @@ bool awsl = false；`
 ## 301-400
 ## 401-500
 [[470. Implement Rand10() Using Rand7()|470. Implement Rand10() Using Rand7()]]   
+[[472. Concatenated Words|472. Concatenated Words]]   
 [[478. Generate Random Point in a Circle|478. Generate Random Point in a Circle]]  
 [[497. Random Point in Non-overlapping Rectangles|497. Random Point in Non-overlapping Rectangles]]  
 ## 501-600
