@@ -15,7 +15,10 @@ bool awsl = false；`
 # 题库记录区
 ## 1-100
 ## 101-200
+[[168. Excel Sheet Column Title|168. Excel Sheet Column Title]] 
+
 ## 201-300
+[[212. Word Search II|212. Word Search II]]   
 [[289. Game of Life|289. Game of Life]]   
 
 ## 301-400
