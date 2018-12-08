@@ -14,26 +14,31 @@ bool awsl = false；`
 
 # 题库记录区
 ## 1-100
+[[69. Sqrt(x)（开整数平方根）|69. Sqrt(x)]] 
+
 ## 101-200
-[[168. Excel Sheet Column Title|168. Excel Sheet Column Title]] 
+[[168. Excel Sheet Column Title（Excel表列名称）|168. Excel Sheet Column Title]] 
 
 ## 201-300
-[[212. Word Search II|212. Word Search II]]   
-[[289. Game of Life|289. Game of Life]]   
+[[204. Count Primes（质数）|204. Count Primes]]   
+
+[[212. Word Search II（单词搜索2）|212. Word Search II]]   
+[[289. Game of Life（生命游戏）|289. Game of Life]]   
 
 ## 301-400
 ## 401-500
-[[470. Implement Rand10() Using Rand7()|470. Implement Rand10() Using Rand7()]]   
-[[472. Concatenated Words|472. Concatenated Words]]   
-[[478. Generate Random Point in a Circle|478. Generate Random Point in a Circle]]  
-[[497. Random Point in Non-overlapping Rectangles|497. Random Point in Non-overlapping Rectangles]]  
+[[470. Implement Rand10() Using Rand7()（用Rand7()实现Rand10()）|470. Implement Rand10() Using Rand7()]]   
+[[472. Concatenated Words（连接词）|472. Concatenated Words]]   
+[[478. Generate Random Point in a Circle（在圆内随机生成点）|478. Generate Random Point in a Circle]]  
+[[497. Random Point in Non-overlapping Rectangles（非重叠矩形中的随机点）|497. Random Point in Non-overlapping Rectangles]]  
 ## 501-600
-[[519. Random Flip Matrix|519. Random Flip Matrix]]  
-[[528. Random Pick with Weight|528. Random Pick with Weight]]  
+[[519. Random Flip Matrix（随机翻转矩阵）|519. Random Flip Matrix]]  
+[[528. Random Pick with Weight（按权重随机选择）|528. Random Pick with Weight]]  
+[[507. Perfect Number（完美数）|528. Random Pick with Weight]]  
 
 ## 601-700
 ## 701-800
-[[710. Random Pick with Blacklist|710. Random Pick with Blacklist]]  
+[[710. Random Pick with Blacklist（随机数的黑名单）|710. Random Pick with Blacklist]]  
 
 ## 801-900
 ## 901-1000
