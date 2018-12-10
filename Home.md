@@ -40,7 +40,9 @@ bool awsl = false；`
 
 ## 601-700
 ## 701-800
-[[710. Random Pick with Blacklist（随机数的黑名单）|710. Random Pick with Blacklist]]  
+[[710. Random Pick with Blacklist（随机数的黑名单）|710. Random Pick with Blacklist]]   
+[[788. Rotated Digits（旋转数）|710. Random Pick with Blacklist]]   
 
 ## 801-900
+
 ## 901-1000
