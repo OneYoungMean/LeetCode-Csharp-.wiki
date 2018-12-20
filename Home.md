@@ -44,6 +44,8 @@ bool awsl = false；`
 [[507. Perfect Number（完美数）|528. Random Pick with Weight]]  
 
 ## 601-700
+[[687. Longest Univalue Path（最长单一路径）|687. Longest Univalue Path]]  
+
 ## 701-800
 [[710. Random Pick with Blacklist（随机数的黑名单）|710. Random Pick with Blacklist]]   
 [[728. Self Dividing Numbers（自我分割数）|728. Self Dividing Numbers]]   
