@@ -15,6 +15,7 @@ bool awsl = false；`
 # 题库记录区
 ## 1-100
 
+[[6. ZigZag Conversion（Z字排序法）|6. ZigZag Conversion]]   
 [[20. Valid Parentheses（有效的括号）|20. Valid Parentheses]]   
 [[69. Sqrt(x)（开整数平方根）|69. Sqrt(x)]] 
 
