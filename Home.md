@@ -14,7 +14,6 @@ bool awsl = false；`
 
 # 题库记录区
 ## 1-100
-1. Two Sum
 [[1. Two Sum（两数求和）|1. Two Sum]]   
 [[6. ZigZag Conversion（Z字排序法）|6. ZigZag Conversion]]   
 [[20. Valid Parentheses（有效的括号）|20. Valid Parentheses]]   
